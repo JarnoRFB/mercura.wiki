@@ -1,9 +1,5 @@
 ## Dialog 1
-M: Hallo! In @sys.location:yourcity ist @disease:disease ausgebrochen! Möchtest du wissen wie man sich schützen kann?
-
-U: Ja
-
-M: @disease:disease wird durch Tröpfcheninfektion übertragen. Weißt du was das bedeutet?
+M: Hallo! In @sys.location:yourcity ist @disease:disease ausgebrochen! Ich möchte dir helfen gesund zu bleiben. @disease:disease wird durch Tröpfcheninfektion übertragen. Weißt du was das bedeutet?
 
 U: Nein. Bitte sag mir was das bedeutet.
 
