@@ -1,21 +1,38 @@
 relevant symptoms from the dataset:
 'Ausschlag an Haut oder Schleimhaut mit Flecken, Bläschen oder Pusteln (außer Herpes zoster)',
+
  'Ausschlag an Haut oder Schleimhaut mit gleichzeitig vorhandenen Papeln, Bläschen bzw. Pusteln und Schorf (sog. Sternenhimmel)',
+
  'Ausschlag, einseitig auf Hautsegment beschränkt, bläschenförmig',
+
  'Brennen, Juckreiz',
+
  'Durchfall und/oder Erbrechen',
+
  'Durchfall, nicht näher bezeichnet',
+
  'Fetales (kongenitales) Varizellensyndrom',
+
  'Fieber',
+
  'Gliederschmerzen',
+
  'Husten',
+
  'Muskel-, Glieder-, Rücken- oder Kopfschmerzen',
+
  'Pneumonie (Lungenentzündung)',
+
  'Schmerzen im betroffenen Bereich (Zosterneuralgie)',
+
  'Schmerzen, einseitig auf ein Hautsegment lokalisiert, ohne Ausschlag',
+
  'akuter Krankheitsbeginn',
+
  'akutes schweres Atemnotsyndrom (ARDS)',
+
  'andere Symptome',
+
  'beatmungspflichtige Atemwegserkrankung'
 
 
