@@ -8,7 +8,7 @@ Schwäche, Schweißausbrüche,
 Schnupfen,  Übelkeit, Erbrechen,
 Durchfall.
 ### Schutzmaßnahmen:
-https://grippeweb.rki.de/Images/Hygienetipps.png
+![](https://grippeweb.rki.de/Images/Hygienetipps.png)
 Erkältungs- und Grippeviren verbreiten sich auf dem Weg der sogenannten Tröpfcheninfektion: Wer infiziert ist, versprüht beim Husten oder Niesen virenhaltige Tröpfchen. Auch beim Naseputzen gelangen Viren auf das Taschentuch und die Hände. Von dort erreichen sie andere Menschen oder Gegenstände. Über Gegenstände, die von vielen Menschen angefasst werden, wie Türklinken oder Haltegriffe in der U-Bahn, werden Viren leicht von Person zu Person übertragen. Zudem begünstigt direkter Kontakt durch Händeschütteln oder Umarmungen die Übertragung von Erkältungs- und Grippeviren.
 
 Um sich oder andere vor solchen Viren zu schützen, ist es daher am wirksamsten, ihre Verbreitung zu verhindern. Konkret bedeutet das zum Beispiel, dass man sich häufig die Hände wäscht und benutzte Taschentücher nicht herumliegen lässt.
