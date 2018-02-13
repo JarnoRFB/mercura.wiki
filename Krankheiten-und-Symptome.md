@@ -15,7 +15,12 @@ Um sich oder andere vor solchen Viren zu schützen, ist es daher am wirksamsten,
 Auch wenn die Beschwerden schon wieder abklingen, ist man noch bis zu einer Woche ansteckend. Daher ist es gut, in dieser Zeit mit weniger Menschen Kontakt zu haben und zum Beispiel von zu Hause aus zu arbeiten, wenn das möglich ist.
 
 #### Impfung
-Die Gesundheitsbehörden in Deutschland, den USA und vielen anderen Ländern raten Menschen mit einem hohen Risiko für Grippekomplikationen zu einer jährlichen Schutzimpfung vor Beginn der Grippesaison. In Deutschland ist die Ständige Impfkommission am Robert Koch-Institut in Berlin (STIKO) für Impfempfehlungen verantwortlich. Die STIKO empfiehlt die jährliche Grippeimpfung für Menschen ab 60 Jahren, Personen mit chronischen Erkrankungen wie Asthma, Herz-Kreislauf-Krankheiten, Diabetes oder HIV. Auch Schwangeren wird die Impfung angeraten.
+Empfehlung des RKI:
+Erwachsene mit chronischen Herz- Kreislauferkrankungen, chronischen Erkrankungen der Atemwege, chronischen Nierenerkrankungen, Stoffwechselkrankheiten wie Diabetes mellitus, Krankheiten des Abwehrsystems und des Blutes, sowie chronischen neurologischen Erkrankungen.
+Personen, die durch ihre Tätigkeit in erhöhtem Maße einer Infektion ausgesetzt sind, z.B. medizinisches Personal und Mitarbeiter an Arbeitsplätzen mit regem Publikumsverkehr.
+Alle Personen über 60 Jahre
+Schwangere (gesunde Schwangere ab dem 2. Trimenon, Schwangere mit chronischen Grundkrankheiten zu jedem Zeitpunkt der Schwangerschaft nach kritischer Abwägung von Risiko und Nutzen der Impfung)
+
 
 Die Empfehlung gilt zudem für Personen, die Kinder, alte oder kranke Menschen betreuen – die also zum Beispiel in Alten- und Pflegeheimen, Krankenhäusern oder Kindergärten arbeiten. Die Behörden empfehlen die Schutzimpfung in diesem Fall aus zwei Gründen: Zum einen sind die Betreuerinnen und Betreuer den Viren sehr häufig ausgesetzt. Zum anderen können sie leicht andere Personen anstecken, denen eine Grippeerkrankung ernsthaft schaden könnte
 ### Gefahrengruppe
