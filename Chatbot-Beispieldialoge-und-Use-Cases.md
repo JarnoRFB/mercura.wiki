@@ -31,3 +31,21 @@ U: Woher weiß ich denn ob jemand krank ist? Von wem muss ich mich fernhalten?
 M: Beim Norovirus beträgt die Zeit von der Ansteckung bis zu ersten Beschwerden sechs Stunden bis zwei Tage. Die Erkrankung beginnt oft sehr plötzlich mit:
 starken Durchfällen, schwallartigem heftigem Erbrechen,
 Bauchschmerzen und manchmal Übelkeit, Kopf- und Gliederschmerzen, Mattigkeit sowie leicht erhöhter Körpertemperatur.
+
+## 3
+U: Mercura, was sind die Symptome von der Grippe?
+M: Sind sie sich unsicher ob sie vielleicht die Grippe haben?
+U: Ja.
+M: Von einer normalen Erkältung, die man auch grippalen Infekt nennt, unterscheidet sich die 'echte' Grippe, die sogenannte Influenza, besonders durch ihren plötzlichen Beginn. Möchten Sie mehr erfahren?
+U: Ja, wie ist das denn bei der Erkältung?
+M: Bei einem grippalen Infekt, kündigen sich erste Symptome, wie Schnupfen, Halsschmerzen und gelegentliche Kopfschmerzen oft schon früh an. Eine Influenza beginnt jedoch mit plötzlichem Fieber, Schwächegefühl und Kopf- und Gliederschmerzen. Kann ich dir noch irgendwie helfen?
+U: Wie lange dauert eine Grippe und muss man damit zum Arzt gehen?
+M: Bei einem unkomplizierten Verlauf halten die Beschwerden etwa 5 bis 7 Tage an.
+U: Was sind denn mögliche Komplikationen?
+M: Als häufigste Komplikationen werden Lungenentzündungen gefürchtet. Bei Kindern können sich auch Mittelohrentzündungen entwickeln. Selten können Entzündungen des Gehirns oder des Herzmuskels auftreten.
+U: Kann man daran auch sterben?
+M: In seltenen Fällen, besonders bei schon geschwächten Personen, kann die Grippe zum Tod führen.
+U: Und wann muss ich jetzt zum Arzt?
+M: Wenn die Krankheitszeichen plötzlich einsetzen und das Allgemeinbefinden schwer beeinträchtigen, ist es ratsam direkt eine Ärztin oder einen Arzt aufzusuchen. Besonders bei anhaltend hohem Fieber sollte spätestens ab dem dritten Erkrankungstag eine Arztpraxis aufgesucht werden.
+U: Vielen Dank
+M: Sehr gerne!
