@@ -1,3 +1,12 @@
+FOLGENDES WURDE NACHTRÄGLICH GEMACHT:
+
+- 'Durchfall und/oder Erbrechen' und 'Durch, nicht näher bezeichnet' wurden zusammengefasst als 'Durchfall'
+- 'Gliederschmerzen' wurde zu'Muskel-, Glieder-, Rücken- oder Kopfschmerzen' hinzugezählt, was ein bereits existierendes Symptom ist.
+- Symptome, die mit 'Menigitis' anfangen wurden als 'Hirnhautentzündung' zusammengefasst
+- Symptome mit Klammern wurden bis auf die Klammer gelöscht, wenn der Inhalt mit einem Großbuchstaben anfängt
+
+
+
 '14-3-3-Protein im Liquor (nur bei Erkrankungsdauer weniger als 2 Jahre)',
  'ARDS',
  'Abschuppen der Haut bei Abheilung des Exanthems unter Betonung der palmoplantaren Bereiche',
