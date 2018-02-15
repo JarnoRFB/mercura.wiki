@@ -1,0 +1,4 @@
+script RKI system:
+
+Aus der Perspektive der Bevölkerung funktioniert der jetzige Meldeweg für Erreger wie Noro-Viren, Influenza und Windpocken nur suboptimal: Der Verdacht von Noroviren muss vom Arzt gar nicht gemeldet werden, und bei anderen Krankheiten dauert es mehrere Tage bis das Robert-Koch-Institut Berichte über Epidemien verbreiten kann.
+Wir haben ein Machine Learning Modell entwickelt dass von der Symptomverteilung auf die Verteilung von Krankheiten in der Bevölkerung schließen kann. Durch tägliche Berichte von Ärzten über Symptome können wir live über die epidemiologische Lage in Deutschland informieren. Überschreitet die geschätzte Fallzahl einer Krankheit einen bestimmten Schwellenwert, den wir als kritisch für den Ausbruch von Epidemien bewertet haben, kann sofort eine Meldung an die Bevölkerung gegeben werden, die über Präventive Maßnahmen aufklärt.
