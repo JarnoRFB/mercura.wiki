@@ -39,13 +39,10 @@ relevant symptoms from the dataset:
 
 ## Influenza
 ### Symptome: 
-respiratorische
-Sekrete in Tröpfchenform,
-plötzlicher von Beginn mit Fieber, Husten und Muskel- oder
-Kopfschmerzen.
-Schwäche, Schweißausbrüche,
-Schnupfen,  Übelkeit, Erbrechen,
-Durchfall.
+Typische Symptome für die 'echte' Grippe (Influenza) sind plötzlicher Beginn von Fieber mit Schnupfen, Husten und Kopf- und Gliederschmerzen. Zusätzlich leiden viele Menschen mit Influenza unter Schwäche, Schweißausbrüchen, Übelkeit, Erbrechen und Durchfall. Bei einem unkomplizierten Verlauf halten die Beschwerden etwa 5 bis 7 Tage an.
+
+
+
 ### Schutzmaßnahmen:
 ![](https://grippeweb.rki.de/Images/Hygienetipps.png)
 Erkältungs- und Grippeviren verbreiten sich auf dem Weg der sogenannten Tröpfcheninfektion: Wer infiziert ist, versprüht beim Husten oder Niesen virenhaltige Tröpfchen. Auch beim Naseputzen gelangen Viren auf das Taschentuch und die Hände. Von dort erreichen sie andere Menschen oder Gegenstände. Über Gegenstände, die von vielen Menschen angefasst werden, wie Türklinken oder Haltegriffe in der U-Bahn, werden Viren leicht von Person zu Person übertragen. Zudem begünstigt direkter Kontakt durch Händeschütteln oder Umarmungen die Übertragung von Erkältungs- und Grippeviren.
