@@ -1,0 +1,1 @@
+Copyright: <a href='https://www.123rf.com/profile_vavavka'>vavavka / 123RF Stock Photo</a>
